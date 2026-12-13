@@ -26,8 +26,8 @@
 | --- | --- |
 | 主定理、关键引理和复用库定理的传递公理 | [Audit.lean](verification/Audit.lean) 与 [audit.log](verification/audit.log)。主定理的完整集合为 `propext`、`Classical.choice`、`Quot.sound`。 |
 | 原始配置的增量核验 | [comparator.json](comparator.json) 与 [incremental.json](verification/incremental.json)。结论为 `accepted`。 |
-| 从证明提交 `fe07485` 导出源码，重建本项目后逐一重放 | [replay.log](verification/replay.log) 与 [paranoid.json](verification/paranoid.json)。陈述比对、公理检查、Lean default、Lean paranoid、lean4lean、nanoda、con-leche、con-ron 全部 `success`。总判定为 `accepted`。 |
-| 独立构建 | 从 `83bab28` 仅导出 `output/` 和 `input/license/`，起初没有 `.lake` 和 `Challenge.lean`。八个项目模块均构建成功，没有产生 `Challenge.olean`，两项核验日志逐字相符。见 [independent.log](verification/independent.log)。 |
+| 从证明提交 `19bd467` 导出源码，重建本项目后逐一重放 | [replay.log](verification/replay.log) 与 [paranoid.json](verification/paranoid.json)。陈述比对、公理检查、Lean default、Lean paranoid、lean4lean、nanoda、con-leche、con-ron 全部 `success`。总判定为 `accepted`。 |
+| 独立构建 | 从 `5151619` 仅导出 `output/` 和 `input/license/`，起初没有 `.lake` 和 `Challenge.lean`。八个项目模块均构建成功，没有产生 `Challenge.olean`，两项核验日志逐字相符。见 [independent.log](verification/independent.log)。 |
 | 题意检查 | [Scope.lean](verification/Scope.lean) 与 [scope.log](verification/scope.log)。证明每个边标签的能量系数、所有实际分母非零，以及单点图的非零混合方向系数。主定理不依赖这些检查。 |
 
 两次 Comparator 运行均从源文件分别构建、导出题面与解答。题面侧的 `sorry` 警告来自保留的占位，解答侧无此警告。六检查器重放开始时，项目 `.lake/` 中只有 `package-overrides.json`，复用同版依赖及其构建缓存。依赖的 Git 修订和许可证另经[核对](../input/README.md)。macOS 缺少 bubblewrap，按本题工作流对已审阅的本地源码使用 `--inadvisably-no-sandbox`，报告为 `sandboxed: false`。Comparator 检查 Lean 陈述的一致性和证明，物理表述的对应另见[原题](../input/atlas.md)与[证明说明](PROOF.md)。
