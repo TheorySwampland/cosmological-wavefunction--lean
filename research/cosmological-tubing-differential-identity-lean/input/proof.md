@@ -1,6 +1,6 @@
 # Proof of the canonical tubing differential identity
 
-The proposition specified in [Physics Atlas problem 100](../input/100-cosmological-tubing-differential-identity.md) is true. The argument below proves the full rational differential-form identity for every allowed graph, tubing, and vertex. It uses a local factorization of the alternating child-deletion sum and a cancellation on the finite poset of removable tubes.
+The proposition specified in [Physics Atlas problem 100](https://github.com/TheorySwampland/cosmological-wavefunction/blob/main/research/cosmological-tubing-differential-identity/input/100-cosmological-tubing-differential-identity.md) is true. The argument below proves the full rational differential-form identity for every allowed graph, tubing, and vertex. It uses a local factorization of the alternating child-deletion sum and a cancellation on the finite poset of removable tubes.
 
 **Status:** complete derivation from this exploration; result awaits separate review. The finite calculations recorded below are supporting evidence, not the proof.
 
@@ -219,9 +219,9 @@ The conclusion concerns the specified equation 52. It does not establish the sou
 
 ## Source and computational evidence
 
-The authoritative target and source hierarchy are fixed in [the input manifest](../input/README.md). The reference formula is equation 52, TeX label `eq:actionDlog`, of Capuano, Ferro, Łukowski, and Palazio, [Canonical Differential Equations for Cosmology from Positive Geometries, arXiv 2505.14609v2](https://arxiv.org/abs/2505.14609v2); the corresponding [local author source](../input/arxiv-2505.14609v2/source/Cosmo_diffeqs_v4.tex) also defines the form at `eq:omegageneric`. The proof above is the result of this exploration, not a proof attributed to that paper.
+The authoritative target and source hierarchy are fixed in [the input manifest](../input/README.md). The reference formula is equation 52, TeX label `eq:actionDlog`, of Capuano, Ferro, Łukowski, and Palazio, [Canonical Differential Equations for Cosmology from Positive Geometries, arXiv 2505.14609v2](https://arxiv.org/abs/2505.14609v2); the corresponding local author source also defines the form at `eq:omegageneric`. The proof above is the result of this exploration, not a proof attributed to that paper.
 
-[The exact experiment](../work/exact_experiment.py) computes all exterior coefficients using independent unshifted tube energies and rational arithmetic, at one nonsingular rational point for each example. [Its transcript](../work/experiment-result.txt) records zero residuals for 40 vertex choices across 11 examples: a singleton, multi-vertex root, nested chains, branching, nested branching, multiple exposed vertices, and a forest on six vertices. It retains every differential bidegree. These point evaluations do not prove a rational identity; the proof is (1)–(13).
+[The exact experiment](https://github.com/TheorySwampland/cosmological-wavefunction/blob/main/research/cosmological-tubing-differential-identity/work/exact_experiment.py) computes all exterior coefficients using independent unshifted tube energies and rational arithmetic, at one nonsingular rational point for each example. [Its transcript](https://github.com/TheorySwampland/cosmological-wavefunction/blob/main/research/cosmological-tubing-differential-identity/work/experiment-result.txt) records zero residuals for 40 vertex choices across 11 examples: a singleton, multi-vertex root, nested chains, branching, nested branching, multiple exposed vertices, and a forest on six vertices. It retains every differential bidegree. These point evaluations do not prove a rational identity; the proof is (1)–(13).
 
 From the research unit, the experiment can be reproduced with:
 
@@ -229,4 +229,4 @@ From the research unit, the experiment can be reproduced with:
 uv run work/exact_experiment.py
 ```
 
-The complementary local derivation is retained in [the algebraic route record](../work/algebraic-route.md).
+The complementary local derivation is retained in [the algebraic route record](https://github.com/TheorySwampland/cosmological-wavefunction/blob/main/research/cosmological-tubing-differential-identity/work/algebraic-route.md).

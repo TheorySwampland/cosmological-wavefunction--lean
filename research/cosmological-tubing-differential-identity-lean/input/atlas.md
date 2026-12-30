@@ -1,10 +1,10 @@
 # 100. Canonical tubing differential identity for cosmological wavefunctions
 
-[Main comparison table](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/hep-th-open-problems-significance-2026-09-28.md#problem-100)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/hep-th-open-problems-significance-2026-09-28.md#problem-100)
 
 Stable problem ID: 100. Admitted 2026-10-23.
 
-[Admission and audits](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/broad-expansion-second-admission-audit-2026-10-23.md) · [Initial screening](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/hep-th-broad-expansion-screening-2026-10-22.md) · [Evaluation criteria](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/evaluation-criteria-v2-2026-09-28.md)
+[Admission and audits](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/broad-expansion-second-admission-audit-2026-10-23.md) · [Initial screening](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/hep-th-broad-expansion-screening-2026-10-22.md) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/evaluation-criteria-v2-2026-09-28.md)
 
 Formulated, clarified and audited 2026-10-23. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
@@ -140,4 +140,4 @@ The conclusion does not perform spatial loop-momentum integration, determine int
 
 **Ranges and confidence:** physics Tier 3 upper–Tier 2 lower, medium; mathematics Tier 3 upper–Tier 2 lower, medium. The primary assessments concern a complete affirmative resolution. A counterexample would delimit this formula; a low-order sign or convention correction alone would be a narrower contribution, while a new obstruction to region-variable closure could have more significance. Neither a new proof method nor an extension to general cosmological observables is presumed.
 
-The target is distinct from [#6, tree amplituhedron positive geometry](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/06-tree-amplituhedron-positive-geometry.md). Cosmological wavefunctions provide its physical interface, but the proposition is not a foundational existence claim for quantum cosmology.
+The target is distinct from [#6, tree amplituhedron positive geometry](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/06-tree-amplituhedron-positive-geometry.md). Cosmological wavefunctions provide its physical interface, but the proposition is not a foundational existence claim for quantum cosmology.
