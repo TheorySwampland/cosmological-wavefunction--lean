@@ -1,13 +1,13 @@
 # 输入版本
 
-* [Atlas 100](atlas.md) 是 research-atlas-comparator 仓库 `72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b` 中 `problem/0100-cosmological-tubing-differential-identity/source/entry.md` 的逐字副本。Atlas 原始提交为 `c239c9dc470205da00724fa3d3b5600855714993`。
+* [Atlas 100](atlas.md) 是 research-atlas-comparator 仓库 `72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b` 中 `problem/0100-cosmological-tubing-differential-identity/source/entry.md` 的副本，其中的仓库地址已按现址更新。Atlas 原始提交为 `c239c9dc470205da00724fa3d3b5600855714993`。
 * [Challenge.lean](Challenge.lean) 与 [Definition.lean](../output/ResearchAtlas/Atlas0100CosmologicalTubingDifferentialIdentity/Definition.lean) 来自上述 comparator 提交的 `lean/ResearchAtlas/Atlas0100CosmologicalTubingDifferentialIdentity/`，均按原字节保存。前者仅供对照核验，解答只导入后者及证明模块。
-* [数学证明](proof.md) 来自 cosmological-wavefunction 仓库 `14945b1455ea76f154098cd57171f324e59b9752` 的 [原探索成果](https://github.com/TheorySwampland/cosmological-wavefunction/blob/14945b1455ea76f154098cd57171f324e59b9752/research/cosmological-tubing-differential-identity/output/proof.md)。本副本保留了作者的原始链接，相关文献及实验记录可从原探索成果进入。
+* [数学证明](proof.md) 来自 cosmological-wavefunction 仓库 `14945b1455ea76f154098cd57171f324e59b9752` 的 [原探索成果](https://github.com/TheorySwampland/cosmological-wavefunction/blob/14945b1455ea76f154098cd57171f324e59b9752/research/cosmological-tubing-differential-identity/output/proof.md)。本副本中指向原仓的相对链接已按现址改写，相关文献及实验记录可从原探索成果进入。
 * [Lean](../output/lean-toolchain) 固定到 `v4.37.0-rc1`，mathlib 固定到 `31ce06eaadf4a200c0e1407c5f10953cf606b8f8`。依赖锁沿用题面工程所需的 mathlib 依赖闭包。第 100 题不引用 constructive_qft_comparator。
 
 ## 来源复核
 
-按 `git show` 导出 [Atlas 题面](https://github.com/ACACIA0047/research-atlas-comparator/tree/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0100-cosmological-tubing-differential-identity)、[Lean 原文件](https://github.com/ACACIA0047/research-atlas-comparator/tree/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/lean/ResearchAtlas/Atlas0100CosmologicalTubingDifferentialIdentity) 与本仓原稿后，逐字节比对通过。`atlas.md` 与 [Atlas 仓原始文本](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/100-cosmological-tubing-differential-identity.md) 只有五个相对链接改为固定提交的链接。`proof.md` 内的相对路径沿用原稿，独立导出时请直接阅读本目录的 [atlas.md](atlas.md) 和 [proof.md](proof.md)。论文式 (52) 的出处是 [arXiv:2505.14609v2](https://arxiv.org/html/2505.14609v2#S3.E52)。[校验清单](../output/verification/source.sha256) 以 `output/` 为相对路径起点。
+按 `git show` 导出 [Atlas 题面](https://github.com/ACACIA0047/research-atlas-comparator/tree/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0100-cosmological-tubing-differential-identity)、[Lean 原文件](https://github.com/ACACIA0047/research-atlas-comparator/tree/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/lean/ResearchAtlas/Atlas0100CosmologicalTubingDifferentialIdentity) 与本仓原稿后，逐字节比对通过。`atlas.md` 与 [Atlas 仓原始文本](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/100-cosmological-tubing-differential-identity.md) 只有五个相对链接改为固定提交的链接。论文式 (52) 的出处是 [arXiv:2505.14609v2](https://arxiv.org/html/2505.14609v2#S3.E52)。[校验清单](../output/verification/source.sha256) 以 `output/` 为相对路径起点。
 
 ## 依赖与许可
 
